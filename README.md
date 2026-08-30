@@ -223,9 +223,3 @@ Production targets that are not claimed as implemented:
 - An independently sourced benchmark of at least 100 cases.
 - Published scale, latency, and reliability results.
 - Regulatory certification or universal risk detection.
-
-## Responsible use
-
-Interlock is a sandbox prototype for demonstrating action-aware controls.
-
-Do not connect it to production infrastructure or provide production credentials without replacing the development signing model, configuring durable storage, integrating enterprise identity, and completing an independent security review.
